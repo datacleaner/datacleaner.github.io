@@ -1,7 +1,10 @@
 _site
 .sass-cache
 .jekyll-metadata
+.jekyll-cache
 .project
 .settings
 .classpath
 target/
+vendor/
+.bundle

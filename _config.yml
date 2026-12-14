@@ -8,6 +8,8 @@ description: >
   master data management, business intelligence and governance.
 url: "https://datacleaner.github.io"
 releases: [
+  {"version": "5.10.2"},
+  {"version": "5.10.1"},
   {"version": "5.10.0"},
   {"version": "5.9.0"},
   {"version": "5.8.1"},
